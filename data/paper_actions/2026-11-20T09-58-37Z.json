@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-11-20T09:58:37.296401Z",
+  "result": "submitted",
+  "target_symbols": [
+    "WMT",
+    "COST",
+    "AAPL",
+    "LLY",
+    "KO"
+  ],
+  "actions": [
+    {
+      "symbol": "ABBV",
+      "side": "sell",
+      "quantity": 6.164349315,
+      "status": "submitted"
+    },
+    {
+      "symbol": "AMD",
+      "side": "sell",
+      "quantity": 3.173320178,
+      "status": "submitted"
+    },
+    {
+      "symbol": "V",
+      "side": "sell",
+      "quantity": 4.370513568,
+      "status": "submitted"
+    },
+    {
+      "symbol": "WMT",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    },
+    {
+      "symbol": "AAPL",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    },
+    {
+      "symbol": "KO",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    }
+  ]
+}

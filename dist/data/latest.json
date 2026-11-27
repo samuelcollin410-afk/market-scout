@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T10:49:57.176618Z",
+  "generated_at": "2026-11-27T10:48:32.395233Z",
   "status": "ok",
   "market_status": "ok",
   "message": "Daily research scan complete. Review the evidence before recording a paper decision.",
@@ -860,8 +860,8 @@
   "paper_bot": {
     "mode": "ALPACA PAPER ONLY",
     "enabled": true,
-    "status": "waiting",
-    "message": "The weekly paper rebalance is not due yet. No orders submitted.",
+    "status": "submitted",
+    "message": "Weekly paper orders were submitted for the next regular session.",
     "strategy": "Weekly top five: trend screen + current analyst aggregate; 18% of the fixed paper budget per holding.",
     "budget_usd": 10000.0,
     "target_symbols": [
@@ -923,40 +923,28 @@
         "opinion_period": "2026-11-01"
       }
     ],
-    "last_rebalance_at": "2026-11-20T09:58:37.296401Z",
+    "last_rebalance_at": "2026-11-27T10:48:33.826146Z",
     "actions": [
       {
-        "symbol": "ABBV",
-        "side": "sell",
-        "quantity": 6.164349315,
-        "status": "submitted"
-      },
-      {
-        "symbol": "AMD",
-        "side": "sell",
-        "quantity": 3.173320178,
-        "status": "submitted"
-      },
-      {
-        "symbol": "V",
-        "side": "sell",
-        "quantity": 4.370513568,
-        "status": "submitted"
-      },
-      {
-        "symbol": "WMT",
-        "side": "buy",
-        "notional_usd": 1800.0,
-        "status": "submitted"
-      },
-      {
         "symbol": "AAPL",
-        "side": "buy",
-        "notional_usd": 1800.0,
+        "side": "sell",
+        "quantity": 5.092053523,
         "status": "submitted"
       },
       {
         "symbol": "KO",
+        "side": "sell",
+        "quantity": 18.554685084,
+        "status": "submitted"
+      },
+      {
+        "symbol": "ABBV",
+        "side": "buy",
+        "notional_usd": 1800.0,
+        "status": "submitted"
+      },
+      {
+        "symbol": "V",
         "side": "buy",
         "notional_usd": 1800.0,
         "status": "submitted"

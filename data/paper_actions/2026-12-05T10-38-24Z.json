@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-05T10:38:24.134905Z",
+  "result": "submitted",
+  "target_symbols": [
+    "LLY",
+    "COST",
+    "V",
+    "ABBV",
+    "HD"
+  ],
+  "actions": [
+    {
+      "symbol": "WMT",
+      "side": "sell",
+      "quantity": 13.958400989,
+      "status": "submitted"
+    },
+    {
+      "symbol": "HD",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    }
+  ]
+}

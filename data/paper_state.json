@@ -1,37 +1,24 @@
 {
   "schema_version": 1,
   "managed_symbols": [
-    "AAPL",
     "ABBV",
     "COST",
-    "KO",
+    "HD",
     "LLY",
     "V",
     "WMT"
   ],
-  "last_rebalance_at": "2026-11-27T10:48:33.826146Z",
+  "last_rebalance_at": "2026-12-05T10:38:24.134905Z",
   "last_result": "submitted",
   "last_actions": [
     {
-      "symbol": "AAPL",
+      "symbol": "WMT",
       "side": "sell",
-      "quantity": 5.092053523,
+      "quantity": 13.958400989,
       "status": "submitted"
     },
     {
-      "symbol": "KO",
-      "side": "sell",
-      "quantity": 18.554685084,
-      "status": "submitted"
-    },
-    {
-      "symbol": "ABBV",
-      "side": "buy",
-      "notional_usd": 1800.0,
-      "status": "submitted"
-    },
-    {
-      "symbol": "V",
+      "symbol": "HD",
       "side": "buy",
       "notional_usd": 1800.0,
       "status": "submitted"

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:09:26.596428Z",
+  "generated_at": "2026-12-09T14:46:37.111298Z",
   "status": "ok",
   "market_status": "ok",
   "message": "Daily research scan complete. Review the evidence before recording a paper decision.",
   "benchmark": {
     "symbol": "SPY",
-    "return_63d": -5.6363,
-    "as_of": "2026-12-07"
+    "return_63d": -4.7295,
+    "as_of": "2026-12-08"
   },
   "stocks": [
     {
@@ -15,330 +15,330 @@
       "name": "Apple",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 349.41,
-      "return_20d": 2.1219,
-      "excess_63d": 16.202,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 354.085,
+      "return_20d": 1.092,
+      "excess_63d": 17.0733,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 458.79,
-      "return_20d": -13.3639,
-      "excess_63d": -1.2972,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 476.97,
+      "return_20d": -12.3491,
+      "excess_63d": 1.9315,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 130.77,
-      "return_20d": -29.8444,
-      "excess_63d": -36.2979,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 129.77,
+      "return_20d": -27.2386,
+      "excess_63d": -37.1194,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 255.28,
-      "return_20d": -1.6072,
-      "excess_63d": 4.9844,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 259.23,
+      "return_20d": -2.8847,
+      "excess_63d": 7.4376,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 287.74,
-      "return_20d": 1.1388,
-      "excess_63d": -9.2663,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 284.31,
+      "return_20d": -1.2573,
+      "excess_63d": -9.2202,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
-      "status": "Watch",
-      "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 650.57,
-      "return_20d": 6.6298,
-      "excess_63d": 11.7859,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "status": "Research",
+      "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
+      "close": 660.37,
+      "return_20d": 2.9736,
+      "excess_63d": 5.8752,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 314.75,
-      "return_20d": -5.8931,
-      "excess_63d": -4.8928,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 311.46,
+      "return_20d": -8.9032,
+      "excess_63d": -7.0082,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "V",
       "name": "Visa",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 433.55,
-      "return_20d": 2.7638,
-      "excess_63d": 23.3912,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 437.205,
+      "return_20d": 3.6915,
+      "excess_63d": 23.8914,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "WMT",
       "name": "Walmart",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 125.76,
-      "return_20d": 0.2271,
-      "excess_63d": 24.1883,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 126.25,
+      "return_20d": 0.5095,
+      "excess_63d": 23.9908,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "COST",
       "name": "Costco",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 1096.905,
-      "return_20d": 7.0496,
-      "excess_63d": 29.6756,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 1085.57,
+      "return_20d": 4.6585,
+      "excess_63d": 28.6233,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "XOM",
       "name": "Exxon Mobil",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 162.16,
-      "return_20d": -1.6258,
-      "excess_63d": 7.183,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 162.735,
+      "return_20d": -0.6138,
+      "excess_63d": 4.4874,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 563.56,
-      "return_20d": 0.8771,
-      "excess_63d": -25.693,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 563.13,
+      "return_20d": -5.9428,
+      "excess_63d": -26.0576,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 310.355,
-      "return_20d": 5.7752,
-      "excess_63d": -10.0259,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 311.74,
+      "return_20d": -2.441,
+      "excess_63d": -9.5499,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 428.62,
-      "return_20d": -4.2115,
-      "excess_63d": -9.5951,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 419.09,
+      "return_20d": -17.6114,
+      "excess_63d": -14.851,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "ORCL",
       "name": "Oracle",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 94.805,
-      "return_20d": -18.3208,
-      "excess_63d": -35.8168,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 97.22,
+      "return_20d": -18.8278,
+      "excess_63d": -34.8929,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 180.21,
-      "return_20d": -15.6478,
-      "excess_63d": -21.9263,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 183.32,
+      "return_20d": -14.6893,
+      "excess_63d": -20.0808,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "NFLX",
       "name": "Netflix",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 59.01,
-      "return_20d": -6.9096,
-      "excess_63d": -17.5278,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 59.46,
+      "return_20d": -6.9629,
+      "excess_63d": -17.0953,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 368.07,
-      "return_20d": 2.7511,
-      "excess_63d": 5.6064,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 364.525,
+      "return_20d": -3.5418,
+      "excess_63d": 3.8149,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 358.57,
-      "return_20d": -8.4557,
-      "excess_63d": -3.7975,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 361.61,
+      "return_20d": -8.4671,
+      "excess_63d": -2.1224,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 267.885,
-      "return_20d": -2.5731,
-      "excess_63d": 5.6568,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 267.66,
+      "return_20d": -4.6523,
+      "excess_63d": 5.4293,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 1428.39,
-      "return_20d": 5.5627,
-      "excess_63d": 32.9142,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 1423.02,
+      "return_20d": 0.8798,
+      "excess_63d": 31.4624,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "MRK",
       "name": "Merck",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 143.06,
-      "return_20d": -2.5178,
-      "excess_63d": 2.5538,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 143.77,
+      "return_20d": -3.3284,
+      "excess_63d": 2.7657,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "ABBV",
       "name": "AbbVie",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 289.54,
-      "return_20d": -0.6826,
-      "excess_63d": 22.712,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 290.8,
+      "return_20d": -0.8541,
+      "excess_63d": 21.3387,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "BAC",
       "name": "Bank of America",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 46.55,
-      "return_20d": -5.1548,
-      "excess_63d": -19.2468,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 46.515,
+      "return_20d": -7.4144,
+      "excess_63d": -20.5716,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "HD",
       "name": "Home Depot",
-      "status": "Research",
-      "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 352.205,
-      "return_20d": 3.2314,
-      "excess_63d": 18.6565,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "status": "Watch",
+      "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
+      "close": 348.43,
+      "return_20d": -0.7746,
+      "excess_63d": 17.6911,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "MCD",
       "name": "McDonald's",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 284.115,
-      "return_20d": 3.4914,
-      "excess_63d": 17.4705,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 283.41,
+      "return_20d": 1.3554,
+      "excess_63d": 17.2921,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola",
       "status": "Research",
       "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 96.36,
-      "return_20d": 1.2823,
-      "excess_63d": 15.8249,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 97.035,
+      "return_20d": 1.618,
+      "excess_63d": 16.818,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 137.68,
-      "return_20d": -1.5235,
-      "excess_63d": 6.1033,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 137.09,
+      "return_20d": -2.3297,
+      "excess_63d": 6.075,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "CVX",
       "name": "Chevron",
       "status": "Watch",
       "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
-      "close": 211.94,
-      "return_20d": 0.5027,
-      "excess_63d": 7.4082,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "close": 212.4,
+      "return_20d": 1.5685,
+      "excess_63d": 4.8993,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     },
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "status": "Research",
-      "reason": "Passes all three price-trend conditions. Unvalidated research candidate, not a buy recommendation.",
-      "close": 332.555,
-      "return_20d": 2.8627,
-      "excess_63d": 5.0994,
-      "as_of": "2026-12-07",
-      "window_start": "2026-09-08"
+      "status": "Watch",
+      "reason": "Does not pass all three price-trend conditions. This is not a sell recommendation.",
+      "close": 334.62,
+      "return_20d": -0.3098,
+      "excess_63d": 7.7181,
+      "as_of": "2026-12-08",
+      "window_start": "2026-09-09"
     }
   ],
   "mentions": [],
@@ -869,15 +869,15 @@
       "COST",
       "V",
       "WMT",
-      "HD"
+      "KO"
     ],
     "candidates": [
       {
         "symbol": "LLY",
         "name": "Eli Lilly",
-        "score": 42.1429,
-        "return_20d": 5.5627,
-        "excess_63d": 32.9142,
+        "score": 39.5204,
+        "return_20d": 0.8798,
+        "excess_63d": 31.4624,
         "buy_pct": 81.08,
         "opinion_count": 37,
         "opinion_period": "2026-12-01"
@@ -885,9 +885,9 @@
       {
         "symbol": "COST",
         "name": "Costco",
-        "score": 37.688,
-        "return_20d": 7.0496,
-        "excess_63d": 29.6756,
+        "score": 36.0379,
+        "return_20d": 4.6585,
+        "excess_63d": 28.6233,
         "buy_pct": 64.58,
         "opinion_count": 48,
         "opinion_period": "2026-12-01"
@@ -895,9 +895,9 @@
       {
         "symbol": "V",
         "name": "Visa",
-        "score": 33.0622,
-        "return_20d": 2.7638,
-        "excess_63d": 23.3912,
+        "score": 33.7943,
+        "return_20d": 3.6915,
+        "excess_63d": 23.8914,
         "buy_pct": 89.8,
         "opinion_count": 49,
         "opinion_period": "2026-12-01"
@@ -905,21 +905,21 @@
       {
         "symbol": "WMT",
         "name": "Walmart",
-        "score": 33.0211,
-        "return_20d": 0.2271,
-        "excess_63d": 24.1883,
+        "score": 32.8942,
+        "return_20d": 0.5095,
+        "excess_63d": 23.9908,
         "buy_pct": 87.76,
         "opinion_count": 49,
         "opinion_period": "2026-12-01"
       },
       {
-        "symbol": "HD",
-        "name": "Home Depot",
-        "score": 25.5513,
-        "return_20d": 3.2314,
-        "excess_63d": 18.6565,
-        "buy_pct": 63.04,
-        "opinion_count": 46,
+        "symbol": "KO",
+        "name": "Coca-Cola",
+        "score": 25.2785,
+        "return_20d": 1.618,
+        "excess_63d": 16.818,
+        "buy_pct": 80.56,
+        "opinion_count": 36,
         "opinion_period": "2026-12-01"
       }
     ],

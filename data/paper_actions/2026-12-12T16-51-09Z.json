@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-12T16:51:09.037992Z",
+  "result": "submitted",
+  "target_symbols": [
+    "V",
+    "GE",
+    "META"
+  ],
+  "actions": [
+    {
+      "symbol": "ABBV",
+      "side": "sell",
+      "quantity": 6.182781274,
+      "status": "submitted"
+    },
+    {
+      "symbol": "COST",
+      "side": "sell",
+      "quantity": 1.639454605,
+      "status": "submitted"
+    },
+    {
+      "symbol": "HD",
+      "side": "sell",
+      "quantity": 5.039394788,
+      "status": "submitted"
+    },
+    {
+      "symbol": "LLY",
+      "side": "sell",
+      "quantity": 1.336520188,
+      "status": "submitted"
+    },
+    {
+      "symbol": "GE",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    },
+    {
+      "symbol": "META",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    }
+  ]
+}

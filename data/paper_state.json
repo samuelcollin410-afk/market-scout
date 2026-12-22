@@ -1,49 +1,23 @@
 {
   "schema_version": 1,
   "managed_symbols": [
-    "ABBV",
-    "COST",
+    "AMZN",
+    "AVGO",
     "GE",
-    "HD",
-    "LLY",
     "META",
     "V"
   ],
-  "last_rebalance_at": "2026-12-12T16:51:09.037992Z",
+  "last_rebalance_at": "2026-12-22T08:49:58.640953Z",
   "last_result": "submitted",
   "last_actions": [
     {
-      "symbol": "ABBV",
-      "side": "sell",
-      "quantity": 6.182781274,
-      "status": "submitted"
-    },
-    {
-      "symbol": "COST",
-      "side": "sell",
-      "quantity": 1.639454605,
-      "status": "submitted"
-    },
-    {
-      "symbol": "HD",
-      "side": "sell",
-      "quantity": 5.039394788,
-      "status": "submitted"
-    },
-    {
-      "symbol": "LLY",
-      "side": "sell",
-      "quantity": 1.336520188,
-      "status": "submitted"
-    },
-    {
-      "symbol": "GE",
+      "symbol": "AVGO",
       "side": "buy",
       "notional_usd": 1800.0,
       "status": "submitted"
     },
     {
-      "symbol": "META",
+      "symbol": "AMZN",
       "side": "buy",
       "notional_usd": 1800.0,
       "status": "submitted"

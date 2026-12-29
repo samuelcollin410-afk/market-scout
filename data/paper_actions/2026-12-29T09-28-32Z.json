@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-29T09:28:32.791916Z",
+  "result": "submitted",
+  "target_symbols": [
+    "AVGO",
+    "V",
+    "GE",
+    "AMZN",
+    "ABBV"
+  ],
+  "actions": [
+    {
+      "symbol": "META",
+      "side": "sell",
+      "quantity": 2.646265804,
+      "status": "submitted"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "buy",
+      "notional_usd": 1800.0,
+      "status": "submitted"
+    }
+  ]
+}
